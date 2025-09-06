@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>تمارين تفاعلية - موقع تعليمي عربي</title>
+    <link rel="stylesheet" href="css/style.css">
+    <!-- Google Fonts for Arabic typography -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="logo">
+                <h1>تعلّم</h1>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="index.html">الرئيسية</a></li>
+                    <li><a href="subjects.html">المواد الدراسية</a></li>
+                    <li><a href="resources.html">مصادر تعليمية</a></li>
+                    <li><a href="about.html">من نحن</a></li>
+                    <li><a href="contact.html">اتصل بنا</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="exercises-section">
+        <div class="container">
+            <h2 class="section-title">تمارين تفاعلية</h2>
+            <p class="section-description">استخدم هذه التمارين التفاعلية لتعزيز فهمك للمواد الدراسية وتقييم مستوى تقدمك</p>
+            
+            <div class="filter-section">
+                <h3>تصفية حسب المادة:</h3>
+                <div class="filter-buttons">
+                    <button class="filter-btn active" data-filter="all">الكل</button>
+                    <button class="filter-btn" data-filter="arabic">اللغة العربية</button>
+                    <button class="filter-btn" data-filter="math">الرياضيات</button>
+                    <button class="filter-btn" data-filter="science">العلوم</button>
+                    <button class="filter-btn" data-filter="history">التاريخ</button>
+                </div>
+            </div>
+            
+            <div class="exercises-grid">
+                <!-- Arabic Language Exercises -->
+                <div class="exercise-card" data-category="arabic">
+                    <div class="exercise-card-header">
+                        <h3>تمارين قواعد النحو</h3>
+                        <span class="difficulty">المستوى: متوسط</span>
+                    </div>
+                    <div class="exercise-card-body">
+                        <p>مجموعة من التمارين التفاعلية لتعزيز فهم قواعد النحو العربي</p>
+                        <div class="exercise-meta">
+                            <span>عدد التمارين: 25</span>
+                            <span>الوقت المقدر: 30 دقيقة</span>
+                        </div>
+                    </div>
+                    <div class="exercise-card-footer">
+                        <a href="#" class="btn-primary">ابدأ التمرين</a>
+                    </div>
+                </div>
+                
+                <div class="exercise-card" data-category="arabic">
+                    <div class="exercise-card-header">
+                        <h3>تمارين الإملاء</h3>
+                        <span class="difficulty">المستوى: مبتدئ</span>
+                    </div>
+                    <div class="exercise-card-body">
+                        <p>تمارين تفاعلية لتحسين مهارات الإملاء والكتابة باللغة العربية</p>
+                        <div class="exercise-meta">
+                            <span>عدد التمارين: 20</span>
+                            <span>الوقت المقدر: 25 دقيقة</span>
+                        </div>
+                    </div>
+                    <div class="exercise-card-footer">
+                        <a href="#" class="btn-primary">ابدأ التمرين</a>
+                    </div>
+                </div>
+                
+                <!-- Math Exercises -->
+                <div class="exercise-card" data-category="math">
+                    <div class="exercise-card-header">
+                        <h3>تمارين الجبر</h3>
+                        <span class="difficulty">المستوى: متقدم</span>
+                    </div>
+                    <div class="exercise-card-body">
+                        <p>مجموعة من التمارين التفاعلية لحل المعادلات الجبرية والمصفوفات</p>
+                        <div class="exercise-meta">
+                            <span>عدد التمارين: 30</span>
+                            <span>الوقت المقدر: 45 دقيقة</span>
+                        </div>
+                    </div>
+                    <div class="exercise-card-footer">
+                        <a href="#" class="btn-primary">ابدأ التمرين</a>
+                    </div>
+                </div>
+                
+                <div class="exercise-card" data-category="math">
+                    <div class="exercise-card-header">
+                        <h3>تمارين الهندسة</h3>
+                        <span class="difficulty">المستوى: متوسط</span>
+                    </div>
+                    <div class="exercise-card-body">
+                        <p>تمارين تفاعلية لحل مسائل الهندسة والأشكال الهندسية</p>
+                        <div class="exercise-meta">
+                            <span>عدد التمارين: 22</span>
+                            <span>الوقت المقدر: 35 دقيقة</span>
+                        </div>
+                    </div>
+                    <div class="exercise-card-footer">
+                        <a href="#" class="btn-primary">ابدأ التمرين</a>
+                    </div>
+                </div>
+                
+                <!-- Science Exercises -->
+                <div class="exercise-card" data-category="science">
+                    <div class="exercise-card-header">
+                        <h3>تمارين الفيزياء</h3>
+                        <span class="difficulty">المستوى: متقدم</span>
+                    </div>
+                    <div class="exercise-card-body">
+                        <p>تمارين تفاعلية لحل مسائل الفيزياء والميكانيكا</p>
+                        <div class="exercise-meta">
+                            <span>عدد التمارين: 28</span>
+                            <span>الوقت المقدر: 40 دقيقة</span>
+                        </div>
+                    </div>
+                    <div class="exercise-card-footer">
+                        <a href="#" class="btn-primary">ابدأ التمرين</a>
+                    </div>
+                </div>
+                
+                <div class="exercise-card" data-category="science">
+                    <div class="exercise-card-header">
+                        <h3>تمارين الكيمياء</h3>
+                        <span class="difficulty">المستوى: متوسط</span>
+                    </div>
+                    <div class="exercise-card-body">
+                        <p>تمارين تفاعلية لحل مسائل الكيمياء والتفاعلات الكيميائية</p>
+                        <div class="exercise-meta">
+                            <span>عدد التمارين: 24</span>
+                            <span>الوقت المقدر: 35 دقيقة</span>
+                        </div>
+                    </div>
+                    <div class="exercise-card-footer">
+                        <a href="#" class="btn-primary">ابدأ التمرين</a>
+                    </div>
+                </div>
+                
+                <!-- History Exercises -->
+                <div class="exercise-card" data-category="history">
+                    <div class="exercise-card-header">
+                        <h3>تمارين التاريخ الإسلامي</h3>
+                        <span class="difficulty">المستوى: متوسط</span>
+                    </div>
+                    <div class="exercise-card-body">
+                        <p>تمارين تفاعلية حول أحداث وشخصيات التاريخ الإسلامي</p>
+                        <div class="exercise-meta">
+                            <span>عدد التمارين: 20</span>
+                            <span>الوقت المقدر: 30 دقيقة</span>
+                        </div>
+                    </div>
+                    <div class="exercise-card-footer">
+                        <a href="#" class="btn-primary">ابدأ التمرين</a>
+                    </div>
+                </div>
+                
+                <div class="exercise-card" data-category="history">
+                    <div class="exercise-card-header">
+                        <h3>تمارين الجغرافيا</h3>
+                        <span class="difficulty">المستوى: مبتدئ</span>
+                    </div>
+                    <div class="exercise-card-body">
+                        <p>تمارين تفاعلية حول الجغرافيا الطبيعية والبشرية</p>
+                        <div class="exercise-meta">
+                            <span>عدد التمارين: 18</span>
+                            <span>الوقت المقدر: 25 دقيقة</span>
+                        </div>
+                    </div>
+                    <div class="exercise-card-footer">
+                        <a href="#" class="btn-primary">ابدأ التمرين</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <section class="how-to-use">
+        <div class="container">
+            <h2 class="section-title">كيفية استخدام التمارين التفاعلية</h2>
+            <div class="steps-container">
+                <div class="step">
+                    <div class="step-number">1</div>
+                    <div class="step-content">
+                        <h3>اختر التمرين</h3>
+                        <p>اختر التمرين المناسب لمستواك واهتماماتك من القائمة أعلاه</p>
+                    </div>
+                </div>
+                <div class="step">
+                    <div class="step-number">2</div>
+                    <div class="step-content">
+                        <h3>حل الأسئلة</h3>
+                        <p>أجب على الأسئلة المطروحة في التمرين بالترتيب</p>
+                    </div>
+                </div>
+                <div class="step">
+                    <div class="step-number">3</div>
+                    <div class="step-content">
+                        <h3>تحقق من إجاباتك</h3>
+                        <p>بعد الانتهاء، يمكنك التحقق من إجاباتك ومعرفة النتيجة</p>
+                    </div>
+                </div>
+                <div class="step">
+                    <div class="step-number">4</div>
+                    <div class="step-content">
+                        <h3>راجع الأخطاء</h3>
+                        <p>راجع الأخطاء وتعلم منها لتحسين مستواك</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="newsletter">
+        <div class="container">
+            <h2>اشترك في نشرتنا البريدية</h2>
+            <p>احصل على آخر التمارين والتحديثات مباشرة إلى بريدك الإلكتروني</p>
+            <form class="newsletter-form">
+                <input type="email" placeholder="أدخل بريدك الإلكتروني" required>
+                <button type="submit" class="btn">اشترك الآن</button>
+            </form>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <h2>تعلّم</h2>
+                    <p>موقع تعليمي عربي شامل</p>
+                </div>
+                <div class="footer-links">
+                    <h3>روابط سريعة</h3>
+                    <ul>
+                        <li><a href="index.html">الرئيسية</a></li>
+                        <li><a href="subjects.html">المواد الدراسية</a></li>
+                        <li><a href="resources.html">مصادر تعليمية</a></li>
+                        <li><a href="about.html">من نحن</a></li>
+                        <li><a href="contact.html">اتصل بنا</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h3>تواصل معنا</h3>
+                    <p>البريد الإلكتروني: info@learn-arabic.com</p>
+                    <p>الهاتف: +123456789</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2023 موقع تعلّم. جميع الحقوق محفوظة.</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

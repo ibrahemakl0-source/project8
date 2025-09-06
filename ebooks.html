@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>كتب إلكترونية - موقع تعليمي عربي</title>
+    <link rel="stylesheet" href="css/style.css">
+    <!-- Google Fonts for Arabic typography -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="logo">
+                <h1>تعلّم</h1>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="index.html">الرئيسية</a></li>
+                    <li><a href="subjects.html">المواد الدراسية</a></li>
+                    <li><a href="resources.html">مصادر تعليمية</a></li>
+                    <li><a href="about.html">من نحن</a></li>
+                    <li><a href="contact.html">اتصل بنا</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="ebooks-section">
+        <div class="container">
+            <h2 class="section-title">كتب إلكترونية</h2>
+            <p class="section-description">مجموعة متنوعة من الكتب الإلكترونية التعليمية المجانية في مختلف المجالات</p>
+            
+            <div class="filter-section">
+                <h3>تصفية حسب المادة:</h3>
+                <div class="filter-buttons">
+                    <button class="filter-btn active" data-filter="all">الكل</button>
+                    <button class="filter-btn" data-filter="arabic">اللغة العربية</button>
+                    <button class="filter-btn" data-filter="math">الرياضيات</button>
+                    <button class="filter-btn" data-filter="science">العلوم</button>
+                    <button class="filter-btn" data-filter="history">التاريخ</button>
+                </div>
+            </div>
+            
+            <div class="ebooks-grid">
+                <!-- Arabic Language Books -->
+                <div class="ebook-card" data-category="arabic">
+                    <div class="ebook-card-image">
+                        <img src="images/book-arabic-grammar.jpg" alt="كتاب قواعد النحو العربي">
+                    </div>
+                    <div class="ebook-card-content">
+                        <h3>قواعد النحو العربي</h3>
+                        <p>كتاب شامل يغطي قواعد النحو العربي بأسلوب مبسط وسهل الفهم</p>
+                        <div class="ebook-meta">
+                            <span>عدد الصفحات: 120</span>
+                            <span>تاريخ النشر: 2022</span>
+                        </div>
+                        <div class="ebook-actions">
+                            <a href="#" class="btn-primary">تحميل الكتاب</a>
+                            <a href="#" class="btn-secondary">قراءة مباشرة</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="ebook-card" data-category="arabic">
+                    <div class="ebook-card-image">
+                        <img src="images/book-arabic-literature.jpg" alt="كتاب الأدب العربي">
+                    </div>
+                    <div class="ebook-card-content">
+                        <h3>الأدب العربي عبر العصور</h3>
+                        <p>كتاب يستعرض تاريخ الأدب العربي وأهم الأعمال الأدبية عبر العصور المختلفة</p>
+                        <div class="ebook-meta">
+                            <span>عدد الصفحات: 200</span>
+                            <span>تاريخ النشر: 2021</span>
+                        </div>
+                        <div class="ebook-actions">
+                            <a href="#" class="btn-primary">تحميل الكتاب</a>
+                            <a href="#" class="btn-secondary">قراءة مباشرة</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Math Books -->
+                <div class="ebook-card" data-category="math">
+                    <div class="ebook-card-image">
+                        <img src="images/book-algebra.jpg" alt="كتاب الجبر">
+                    </div>
+                    <div class="ebook-card-content">
+                        <h3>أساسيات الجبر</h3>
+                        <p>كتاب يشرح أساسيات الجبر والمعادلات بطريقة مبسطة مع أمثلة وتمارين</p>
+                        <div class="ebook-meta">
+                            <span>عدد الصفحات: 150</span>
+                            <span>تاريخ النشر: 2023</span>
+                        </div>
+                        <div class="ebook-actions">
+                            <a href="#" class="btn-primary">تحميل الكتاب</a>
+                            <a href="#" class="btn-secondary">قراءة مباشرة</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="ebook-card" data-category="math">
+                    <div class="ebook-card-image">
+                        <img src="images/book-geometry.jpg" alt="كتاب الهندسة">
+                    </div>
+                    <div class="ebook-card-content">
+                        <h3>الهندسة التحليلية</h3>
+                        <p>كتاب يشرح مفاهيم الهندسة التحليلية والإحداثيات مع تطبيقات عملية</p>
+                        <div class="ebook-meta">
+                            <span>عدد الصفحات: 180</span>
+                            <span>تاريخ النشر: 2022</span>
+                        </div>
+                        <div class="ebook-actions">
+                            <a href="#" class="btn-primary">تحميل الكتاب</a>
+                            <a href="#" class="btn-secondary">قراءة مباشرة</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Science Books -->
+                <div class="ebook-card" data-category="science">
+                    <div class="ebook-card-image">
+                        <img src="images/book-physics.jpg" alt="كتاب الفيزياء">
+                    </div>
+                    <div class="ebook-card-content">
+                        <h3>أساسيات الفيزياء</h3>
+                        <p>كتاب يشرح المفاهيم الأساسية في الفيزياء بطريقة مبسطة مع تجارب عملية</p>
+                        <div class="ebook-meta">
+                            <span>عدد الصفحات: 220</span>
+                            <span>تاريخ النشر: 2023</span>
+                        </div>
+                        <div class="ebook-actions">
+                            <a href="#" class="btn-primary">تحميل الكتاب</a>
+                            <a href="#" class="btn-secondary">قراءة مباشرة</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="ebook-card" data-category="science">
+                    <div class="ebook-card-image">
+                        <img src="images/book-chemistry.jpg" alt="كتاب الكيمياء">
+                    </div>
+                    <div class="ebook-card-content">
+                        <h3>مبادئ الكيمياء العامة</h3>
+                        <p>كتاب يشرح مبادئ الكيمياء العامة والتفاعلات الكيميائية مع تجارب مخبرية</p>
+                        <div class="ebook-meta">
+                            <span>عدد الصفحات: 190</span>
+                            <span>تاريخ النشر: 2022</span>
+                        </div>
+                        <div class="ebook-actions">
+                            <a href="#" class="btn-primary">تحميل الكتاب</a>
+                            <a href="#" class="btn-secondary">قراءة مباشرة</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- History Books -->
+                <div class="ebook-card" data-category="history">
+                    <div class="ebook-card-image">
+                        <img src="images/book-islamic-history.jpg" alt="كتاب التاريخ الإسلامي">
+                    </div>
+                    <div class="ebook-card-content">
+                        <h3>التاريخ الإسلامي الميسر</h3>
+                        <p>كتاب يستعرض التاريخ الإسلامي بشكل ميسر مع التركيز على أهم الأحداث والشخصيات</p>
+                        <div class="ebook-meta">
+                            <span>عدد الصفحات: 250</span>
+                            <span>تاريخ النشر: 2021</span>
+                        </div>
+                        <div class="ebook-actions">
+                            <a href="#" class="btn-primary">تحميل الكتاب</a>
+                            <a href="#" class="btn-secondary">قراءة مباشرة</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="ebook-card" data-category="history">
+                    <div class="ebook-card-image">
+                        <img src="images/book-geography.jpg" alt="كتاب الجغرافيا">
+                    </div>
+                    <div class="ebook-card-content">
+                        <h3>أساسيات الجغرافيا</h3>
+                        <p>كتاب يشرح أساسيات الجغرافيا الطبيعية والبشرية مع خرائط توضيحية</p>
+                        <div class="ebook-meta">
+                            <span>عدد الصفحات: 170</span>
+                            <span>تاريخ النشر: 2022</span>
+                        </div>
+                        <div class="ebook-actions">
+                            <a href="#" class="btn-primary">تحميل الكتاب</a>
+                            <a href="#" class="btn-secondary">قراءة مباشرة</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <section class="reading-tips">
+        <div class="container">
+            <h2 class="section-title">نصائح للقراءة الفعالة</h2>
+            <div class="tips-container">
+                <div class="tip">
+                    <div class="tip-icon">
+                        <img src="images/icon-time.svg" alt="وقت القراءة">
+                    </div>
+                    <div class="tip-content">
+                        <h3>حدد وقتاً للقراءة</h3>
+                        <p>خصص وقتاً محدداً للقراءة يومياً واجعله جزءاً من روتينك اليومي</p>
+                    </div>
+                </div>
+                <div class="tip">
+                    <div class="tip-icon">
+                        <img src="images/icon-notes.svg" alt="تدوين الملاحظات">
+                    </div>
+                    <div class="tip-content">
+                        <h3>دوّن ملاحظاتك</h3>
+                        <p>احتفظ بدفتر ملاحظات لتدوين الأفكار المهمة والملاحظات أثناء القراءة</p>
+                    </div>
+                </div>
+                <div class="tip">
+                    <div class="tip-icon">
+                        <img src="images/icon-highlight.svg" alt="تمييز النص">
+                    </div>
+                    <div class="tip-content">
+                        <h3>ميّز النصوص المهمة</h3>
+                        <p>استخدم أدوات التمييز لتحديد النصوص المهمة والمفاهيم الأساسية</p>
+                    </div>
+                </div>
+                <div class="tip">
+                    <div class="tip-icon">
+                        <img src="images/icon-discuss.svg" alt="مناقشة المحتوى">
+                    </div>
+                    <div class="tip-content">
+                        <h3>ناقش ما قرأت</h3>
+                        <p>ناقش المحتوى مع الآخرين لتعزيز الفهم وتبادل وجهات النظر</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="newsletter">
+        <div class="container">
+            <h2>اشترك في نشرتنا البريدية</h2>
+            <p>احصل على آخر الكتب والإصدارات مباشرة إلى بريدك الإلكتروني</p>
+            <form class="newsletter-form">
+                <input type="email" placeholder="أدخل بريدك الإلكتروني" required>
+                <button type="submit" class="btn">اشترك الآن</button>
+            </form>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <h2>تعلّم</h2>
+                    <p>موقع تعليمي عربي شامل</p>
+                </div>
+                <div class="footer-links">
+                    <h3>روابط سريعة</h3>
+                    <ul>
+                        <li><a href="index.html">الرئيسية</a></li>
+                        <li><a href="subjects.html">المواد الدراسية</a></li>
+                        <li><a href="resources.html">مصادر تعليمية</a></li>
+                        <li><a href="about.html">من نحن</a></li>
+                        <li><a href="contact.html">اتصل بنا</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h3>تواصل معنا</h3>
+                    <p>البريد الإلكتروني: info@learn-arabic.com</p>
+                    <p>الهاتف: +123456789</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2023 موقع تعلّم. جميع الحقوق محفوظة.</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

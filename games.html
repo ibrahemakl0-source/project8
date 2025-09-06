@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ألعاب تعليمية - موقع تعليمي عربي</title>
+    <link rel="stylesheet" href="css/style.css">
+    <!-- Google Fonts for Arabic typography -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="logo">
+                <h1>تعلّم</h1>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="index.html">الرئيسية</a></li>
+                    <li><a href="subjects.html">المواد الدراسية</a></li>
+                    <li><a href="resources.html">مصادر تعليمية</a></li>
+                    <li><a href="about.html">من نحن</a></li>
+                    <li><a href="contact.html">اتصل بنا</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="games-section">
+        <div class="container">
+            <h2 class="section-title">ألعاب تعليمية</h2>
+            <p class="section-description">مجموعة من الألعاب التعليمية التي تجعل عملية التعلم أكثر متعة وتشويقاً</p>
+            
+            <div class="filter-section">
+                <h3>تصفية حسب المادة:</h3>
+                <div class="filter-buttons">
+                    <button class="filter-btn active" data-filter="all">الكل</button>
+                    <button class="filter-btn" data-filter="arabic">اللغة العربية</button>
+                    <button class="filter-btn" data-filter="math">الرياضيات</button>
+                    <button class="filter-btn" data-filter="science">العلوم</button>
+                    <button class="filter-btn" data-filter="history">التاريخ</button>
+                </div>
+            </div>
+            
+            <div class="games-grid">
+                <!-- Arabic Language Games -->
+                <div class="game-card" data-category="arabic">
+                    <div class="game-card-image">
+                        <img src="images/game-arabic-words.jpg" alt="لعبة الكلمات العربية">
+                        <div class="game-age">8-12 سنة</div>
+                    </div>
+                    <div class="game-card-content">
+                        <h3>لعبة الكلمات المتقاطعة</h3>
+                        <p>لعبة تفاعلية لتعلم المفردات العربية وتحسين مهارات القراءة والكتابة</p>
+                        <div class="game-meta">
+                            <span>المستوى: مبتدئ</span>
+                            <span>عدد اللاعبين: 1</span>
+                        </div>
+                        <a href="#" class="btn-primary">العب الآن</a>
+                    </div>
+                </div>
+                
+                <div class="game-card" data-category="arabic">
+                    <div class="game-card-image">
+                        <img src="images/game-arabic-grammar.jpg" alt="لعبة قواعد النحو">
+                        <div class="game-age">10-15 سنة</div>
+                    </div>
+                    <div class="game-card-content">
+                        <h3>تحدي النحو العربي</h3>
+                        <p>لعبة تحدي لاختبار معرفتك بقواعد النحو العربي بطريقة ممتعة</p>
+                        <div class="game-meta">
+                            <span>المستوى: متوسط</span>
+                            <span>عدد اللاعبين: 1-2</span>
+                        </div>
+                        <a href="#" class="btn-primary">العب الآن</a>
+                    </div>
+                </div>
+                
+                <!-- Math Games -->
+                <div class="game-card" data-category="math">
+                    <div class="game-card-image">
+                        <img src="images/game-math-puzzle.jpg" alt="لعبة الألغاز الرياضية">
+                        <div class="game-age">8-14 سنة</div>
+                    </div>
+                    <div class="game-card-content">
+                        <h3>ألغاز رياضية</h3>
+                        <p>مجموعة من الألغاز الرياضية التفاعلية لتنمية مهارات التفكير المنطقي</p>
+                        <div class="game-meta">
+                            <span>المستوى: متنوع</span>
+                            <span>عدد اللاعبين: 1</span>
+                        </div>
+                        <a href="#" class="btn-primary">العب الآن</a>
+                    </div>
+                </div>
+                
+                <div class="game-card" data-category="math">
+                    <div class="game-card-image">
+                        <img src="images/game-math-race.jpg" alt="سباق الرياضيات">
+                        <div class="game-age">7-12 سنة</div>
+                    </div>
+                    <div class="game-card-content">
+                        <h3>سباق الرياضيات</h3>
+                        <p>لعبة سباق ممتعة تعتمد على حل المسائل الرياضية بسرعة ودقة</p>
+                        <div class="game-meta">
+                            <span>المستوى: مبتدئ-متوسط</span>
+                            <span>عدد اللاعبين: 1-4</span>
+                        </div>
+                        <a href="#" class="btn-primary">العب الآن</a>
+                    </div>
+                </div>
+                
+                <!-- Science Games -->
+                <div class="game-card" data-category="science">
+                    <div class="game-card-image">
+                        <img src="images/game-science-lab.jpg" alt="المختبر العلمي">
+                        <div class="game-age">10-16 سنة</div>
+                    </div>
+                    <div class="game-card-content">
+                        <h3>المختبر العلمي الافتراضي</h3>
+                        <p>لعبة محاكاة للتجارب العلمية في بيئة افتراضية آمنة وتفاعلية</p>
+                        <div class="game-meta">
+                            <span>المستوى: متوسط-متقدم</span>
+                            <span>عدد اللاعبين: 1</span>
+                        </div>
+                        <a href="#" class="btn-primary">العب الآن</a>
+                    </div>
+                </div>
+                
+                <div class="game-card" data-category="science">
+                    <div class="game-card-image">
+                        <img src="images/game-science-quiz.jpg" alt="اختبار العلوم">
+                        <div class="game-age">9-15 سنة</div>
+                    </div>
+                    <div class="game-card-content">
+                        <h3>تحدي العلوم</h3>
+                        <p>لعبة اختبارات علمية تفاعلية تغطي مختلف فروع العلوم</p>
+                        <div class="game-meta">
+                            <span>المستوى: متنوع</span>
+                            <span>عدد اللاعبين: 1-2</span>
+                        </div>
+                        <a href="#" class="btn-primary">العب الآن</a>
+                    </div>
+                </div>
+                
+                <!-- History Games -->
+                <div class="game-card" data-category="history">
+                    <div class="game-card-image">
+                        <img src="images/game-history-adventure.jpg" alt="مغامرة عبر التاريخ">
+                        <div class="game-age">10-16 سنة</div>
+                    </div>
+                    <div class="game-card-content">
+                        <h3>مغامرة عبر التاريخ</h3>
+                        <p>لعبة مغامرات تفاعلية تأخذك في رحلة عبر العصور التاريخية المختلفة</p>
+                        <div class="game-meta">
+                            <span>المستوى: متوسط</span>
+                            <span>عدد اللاعبين: 1</span>
+                        </div>
+                        <a href="#" class="btn-primary">العب الآن</a>
+                    </div>
+                </div>
+                
+                <div class="game-card" data-category="history">
+                    <div class="game-card-image">
+                        <img src="images/game-geography-map.jpg" alt="خريطة العالم">
+                        <div class="game-age">8-14 سنة</div>
+                    </div>
+                    <div class="game-card-content">
+                        <h3>استكشف العالم</h3>
+                        <p>لعبة تفاعلية لاستكشاف خريطة العالم والتعرف على الدول والعواصم</p>
+                        <div class="game-meta">
+                            <span>المستوى: مبتدئ-متوسط</span>
+                            <span>عدد اللاعبين: 1-2</span>
+                        </div>
+                        <a href="#" class="btn-primary">العب الآن</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <section class="game-benefits">
+        <div class="container">
+            <h2 class="section-title">فوائد الألعاب التعليمية</h2>
+            <div class="benefits-container">
+                <div class="benefit">
+                    <div class="benefit-icon">
+                        <img src="images/icon-brain.svg" alt="تنمية المهارات">
+                    </div>
+                    <div class="benefit-content">
+                        <h3>تنمية المهارات العقلية</h3>
+                        <p>تساعد الألعاب التعليمية على تنمية مهارات التفكير المنطقي وحل المشكلات</p>
+                    </div>
+                </div>
+                <div class="benefit">
+                    <div class="benefit-icon">
+                        <img src="images/icon-motivation.svg" alt="زيادة الدافعية">
+                    </div>
+                    <div class="benefit-content">
+                        <h3>زيادة الدافعية للتعلم</h3>
+                        <p>تجعل الألعاب التعليمية عملية التعلم أكثر متعة وتشويقاً مما يزيد من دافعية الطلاب</p>
+                    </div>
+                </div>
+                <div class="benefit">
+                    <div class="benefit-icon">
+                        <img src="images/icon-memory.svg" alt="تعزيز الذاكرة">
+                    </div>
+                    <div class="benefit-content">
+                        <h3>تعزيز الذاكرة</h3>
+                        <p>تساعد الألعاب التعليمية على تعزيز الذاكرة وترسيخ المعلومات بشكل أفضل</p>
+                    </div>
+                </div>
+                <div class="benefit">
+                    <div class="benefit-icon">
+                        <img src="images/icon-social.svg" alt="المهارات الاجتماعية">
+                    </div>
+                    <div class="benefit-content">
+                        <h3>تنمية المهارات الاجتماعية</h3>
+                        <p>تساعد الألعاب الجماعية على تنمية مهارات التواصل والعمل الجماعي</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="newsletter">
+        <div class="container">
+            <h2>اشترك في نشرتنا البريدية</h2>
+            <p>احصل على آخر الألعاب التعليمية والتحديثات مباشرة إلى بريدك الإلكتروني</p>
+            <form class="newsletter-form">
+                <input type="email" placeholder="أدخل بريدك الإلكتروني" required>
+                <button type="submit" class="btn">اشترك الآن</button>
+            </form>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <h2>تعلّم</h2>
+                    <p>موقع تعليمي عربي شامل</p>
+                </div>
+                <div class="footer-links">
+                    <h3>روابط سريعة</h3>
+                    <ul>
+                        <li><a href="index.html">الرئيسية</a></li>
+                        <li><a href="subjects.html">المواد الدراسية</a></li>
+                        <li><a href="resources.html">مصادر تعليمية</a></li>
+                        <li><a href="about.html">من نحن</a></li>
+                        <li><a href="contact.html">اتصل بنا</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h3>تواصل معنا</h3>
+                    <p>البريد الإلكتروني: info@learn-arabic.com</p>
+                    <p>الهاتف: +123456789</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2023 موقع تعلّم. جميع الحقوق محفوظة.</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

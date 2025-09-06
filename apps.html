@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>تطبيقات تعليمية - موقع تعليمي عربي</title>
+    <link rel="stylesheet" href="css/style.css">
+    <!-- Google Fonts for Arabic typography -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="logo">
+                <h1>تعلّم</h1>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="index.html">الرئيسية</a></li>
+                    <li><a href="subjects.html">المواد الدراسية</a></li>
+                    <li><a href="resources.html">مصادر تعليمية</a></li>
+                    <li><a href="about.html">من نحن</a></li>
+                    <li><a href="contact.html">اتصل بنا</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="apps-section">
+        <div class="container">
+            <h2 class="section-title">تطبيقات تعليمية</h2>
+            <p class="section-description">مجموعة من التطبيقات التعليمية المجانية للهواتف الذكية والأجهزة اللوحية</p>
+            
+            <div class="filter-section">
+                <h3>تصفية حسب المادة:</h3>
+                <div class="filter-buttons">
+                    <button class="filter-btn active" data-filter="all">الكل</button>
+                    <button class="filter-btn" data-filter="arabic">اللغة العربية</button>
+                    <button class="filter-btn" data-filter="math">الرياضيات</button>
+                    <button class="filter-btn" data-filter="science">العلوم</button>
+                    <button class="filter-btn" data-filter="multi">متعدد المواد</button>
+                </div>
+            </div>
+            
+            <div class="apps-grid">
+                <!-- Arabic Language Apps -->
+                <div class="app-card" data-category="arabic">
+                    <div class="app-card-image">
+                        <img src="images/app-arabic-learn.jpg" alt="تطبيق تعلم العربية">
+                        <div class="app-platform">
+                            <span class="platform-icon android"></span>
+                            <span class="platform-icon ios"></span>
+                        </div>
+                    </div>
+                    <div class="app-card-content">
+                        <h3>تعلم العربية</h3>
+                        <p>تطبيق شامل لتعلم اللغة العربية للمبتدئين والمتقدمين</p>
+                        <div class="app-meta">
+                            <span>التقييم: 4.8/5</span>
+                            <span>الحجم: 45 ميجابايت</span>
+                        </div>
+                        <div class="app-actions">
+                            <a href="#" class="btn-primary">تحميل للأندرويد</a>
+                            <a href="#" class="btn-secondary">تحميل للآيفون</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="app-card" data-category="arabic">
+                    <div class="app-card-image">
+                        <img src="images/app-arabic-stories.jpg" alt="تطبيق قصص عربية">
+                        <div class="app-platform">
+                            <span class="platform-icon android"></span>
+                            <span class="platform-icon ios"></span>
+                        </div>
+                    </div>
+                    <div class="app-card-content">
+                        <h3>قصص عربية تفاعلية</h3>
+                        <p>تطبيق يحتوي على مجموعة من القصص العربية التفاعلية للأطفال</p>
+                        <div class="app-meta">
+                            <span>التقييم: 4.6/5</span>
+                            <span>الحجم: 60 ميجابايت</span>
+                        </div>
+                        <div class="app-actions">
+                            <a href="#" class="btn-primary">تحميل للأندرويد</a>
+                            <a href="#" class="btn-secondary">تحميل للآيفون</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Math Apps -->
+                <div class="app-card" data-category="math">
+                    <div class="app-card-image">
+                        <img src="images/app-math-genius.jpg" alt="تطبيق عبقري الرياضيات">
+                        <div class="app-platform">
+                            <span class="platform-icon android"></span>
+                            <span class="platform-icon ios"></span>
+                        </div>
+                    </div>
+                    <div class="app-card-content">
+                        <h3>عبقري الرياضيات</h3>
+                        <p>تطبيق تفاعلي لتعلم الرياضيات وحل المسائل بطريقة ممتعة</p>
+                        <div class="app-meta">
+                            <span>التقييم: 4.7/5</span>
+                            <span>الحجم: 35 ميجابايت</span>
+                        </div>
+                        <div class="app-actions">
+                            <a href="#" class="btn-primary">تحميل للأندرويد</a>
+                            <a href="#" class="btn-secondary">تحميل للآيفون</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="app-card" data-category="math">
+                    <div class="app-card-image">
+                        <img src="images/app-math-calculator.jpg" alt="تطبيق الآلة الحاسبة العلمية">
+                        <div class="app-platform">
+                            <span class="platform-icon android"></span>
+                        </div>
+                    </div>
+                    <div class="app-card-content">
+                        <h3>الآلة الحاسبة العلمية</h3>
+                        <p>تطبيق آلة حاسبة علمية متقدمة مع دعم للمعادلات والرسوم البيانية</p>
+                        <div class="app-meta">
+                            <span>التقييم: 4.5/5</span>
+                            <span>الحجم: 25 ميجابايت</span>
+                        </div>
+                        <div class="app-actions">
+                            <a href="#" class="btn-primary">تحميل للأندرويد</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Science Apps -->
+                <div class="app-card" data-category="science">
+                    <div class="app-card-image">
+                        <img src="images/app-science-lab.jpg" alt="تطبيق المختبر العلمي">
+                        <div class="app-platform">
+                            <span class="platform-icon android"></span>
+                            <span class="platform-icon ios"></span>
+                        </div>
+                    </div>
+                    <div class="app-card-content">
+                        <h3>المختبر العلمي الافتراضي</h3>
+                        <p>تطبيق محاكاة للتجارب العلمية في بيئة افتراضية آمنة</p>
+                        <div class="app-meta">
+                            <span>التقييم: 4.9/5</span>
+                            <span>الحجم: 75 ميجابايت</span>
+                        </div>
+                        <div class="app-actions">
+                            <a href="#" class="btn-primary">تحميل للأندرويد</a>
+                            <a href="#" class="btn-secondary">تحميل للآيفون</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="app-card" data-category="science">
+                    <div class="app-card-image">
+                        <img src="images/app-astronomy.jpg" alt="تطبيق استكشاف الفضاء">
+                        <div class="app-platform">
+                            <span class="platform-icon ios"></span>
+                        </div>
+                    </div>
+                    <div class="app-card-content">
+                        <h3>استكشاف الفضاء</h3>
+                        <p>تطبيق تفاعلي لاستكشاف الفضاء والكواكب والنجوم</p>
+                        <div class="app-meta">
+                            <span>التقييم: 4.8/5</span>
+                            <span>الحجم: 80 ميجابايت</span>
+                        </div>
+                        <div class="app-actions">
+                            <a href="#" class="btn-secondary">تحميل للآيفون</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Multi-subject Apps -->
+                <div class="app-card" data-category="multi">
+                    <div class="app-card-image">
+                        <img src="images/app-quiz.jpg" alt="تطبيق اختبارات تعليمية">
+                        <div class="app-platform">
+                            <span class="platform-icon android"></span>
+                            <span class="platform-icon ios"></span>
+                        </div>
+                    </div>
+                    <div class="app-card-content">
+                        <h3>اختبارات تعليمية</h3>
+                        <p>تطبيق يحتوي على اختبارات في مختلف المواد الدراسية</p>
+                        <div class="app-meta">
+                            <span>التقييم: 4.7/5</span>
+                            <span>الحجم: 50 ميجابايت</span>
+                        </div>
+                        <div class="app-actions">
+                            <a href="#" class="btn-primary">تحميل للأندرويد</a>
+                            <a href="#" class="btn-secondary">تحميل للآيفون</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="app-card" data-category="multi">
+                    <div class="app-card-image">
+                        <img src="images/app-learning-platform.jpg" alt="تطبيق منصة تعليمية">
+                        <div class="app-platform">
+                            <span class="platform-icon android"></span>
+                            <span class="platform-icon ios"></span>
+                        </div>
+                    </div>
+                    <div class="app-card-content">
+                        <h3>منصة تعلّم الشاملة</h3>
+                        <p>تطبيق شامل يحتوي على دروس ومحتوى تعليمي في جميع المواد الدراسية</p>
+                        <div class="app-meta">
+                            <span>التقييم: 4.9/5</span>
+                            <span>الحجم: 100 ميجابايت</span>
+                        </div>
+                        <div class="app-actions">
+                            <a href="#" class="btn-primary">تحميل للأندرويد</a>
+                            <a href="#" class="btn-secondary">تحميل للآيفون</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <section class="app-features">
+        <div class="container">
+            <h2 class="section-title">مميزات تطبيقاتنا التعليمية</h2>
+            <div class="features-container">
+                <div class="feature">
+                    <div class="feature-icon">
+                        <img src="images/icon-offline.svg" alt="العمل بدون إنترنت">
+                    </div>
+                    <div class="feature-content">
+                        <h3>العمل بدون إنترنت</h3>
+                        <p>معظم تطبيقاتنا تعمل بدون الحاجة للاتصال بالإنترنت بعد التحميل</p>
+                    </div>
+                </div>
+                <div class="feature">
+                    <div class="feature-icon">
+                        <img src="images/icon-interactive.svg" alt="محتوى تفاعلي">
+                    </div>
+                    <div class="feature-content">
+                        <h3>محتوى تفاعلي</h3>
+                        <p>تحتوي تطبيقاتنا على محتوى تفاعلي يجعل عملية التعلم أكثر متعة وفعالية</p>
+                    </div>
+                </div>
+                <div class="feature">
+                    <div class="feature-icon">
+                        <img src="images/icon-progress.svg" alt="تتبع التقدم">
+                    </div>
+                    <div class="feature-content">
+                        <h3>تتبع التقدم</h3>
+                        <p>إمكانية تتبع تقدم المستخدم وعرض إحصائيات عن أدائه</p>
+                    </div>
+                </div>
+                <div class="feature">
+                    <div class="feature-icon">
+                        <img src="images/icon-updates.svg" alt="تحديثات مستمرة">
+                    </div>
+                    <div class="feature-content">
+                        <h3>تحديثات مستمرة</h3>
+                        <p>نقوم بتحديث تطبيقاتنا بشكل مستمر لإضافة محتوى جديد وتحسين الأداء</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="newsletter">
+        <div class="container">
+            <h2>اشترك في نشرتنا البريدية</h2>
+            <p>احصل على آخر التطبيقات التعليمية والتحديثات مباشرة إلى بريدك الإلكتروني</p>
+            <form class="newsletter-form">
+                <input type="email" placeholder="أدخل بريدك الإلكتروني" required>
+                <button type="submit" class="btn">اشترك الآن</button>
+            </form>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <h2>تعلّم</h2>
+                    <p>موقع تعليمي عربي شامل</p>
+                </div>
+                <div class="footer-links">
+                    <h3>روابط سريعة</h3>
+                    <ul>
+                        <li><a href="index.html">الرئيسية</a></li>
+                        <li><a href="subjects.html">المواد الدراسية</a></li>
+                        <li><a href="resources.html">مصادر تعليمية</a></li>
+                        <li><a href="about.html">من نحن</a></li>
+                        <li><a href="contact.html">اتصل بنا</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h3>تواصل معنا</h3>
+                    <p>البريد الإلكتروني: info@learn-arabic.com</p>
+                    <p>الهاتف: +123456789</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2023 موقع تعلّم. جميع الحقوق محفوظة.</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

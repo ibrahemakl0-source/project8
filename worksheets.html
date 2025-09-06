@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>أوراق عمل - موقع تعليمي عربي</title>
+    <link rel="stylesheet" href="css/style.css">
+    <!-- Google Fonts for Arabic typography -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="logo">
+                <h1>تعلّم</h1>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="index.html">الرئيسية</a></li>
+                    <li><a href="subjects.html">المواد الدراسية</a></li>
+                    <li><a href="resources.html">مصادر تعليمية</a></li>
+                    <li><a href="about.html">من نحن</a></li>
+                    <li><a href="contact.html">اتصل بنا</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="worksheets-section">
+        <div class="container">
+            <h2 class="section-title">أوراق عمل</h2>
+            <p class="section-description">مجموعة من أوراق العمل القابلة للطباعة لمختلف المواد الدراسية</p>
+            
+            <div class="filter-section">
+                <h3>تصفية حسب المادة:</h3>
+                <div class="filter-buttons">
+                    <button class="filter-btn active" data-filter="all">الكل</button>
+                    <button class="filter-btn" data-filter="arabic">اللغة العربية</button>
+                    <button class="filter-btn" data-filter="math">الرياضيات</button>
+                    <button class="filter-btn" data-filter="science">العلوم</button>
+                    <button class="filter-btn" data-filter="history">التاريخ</button>
+                </div>
+            </div>
+            
+            <div class="worksheets-grid">
+                <!-- Arabic Language Worksheets -->
+                <div class="worksheet-card" data-category="arabic">
+                    <div class="worksheet-card-image">
+                        <img src="images/worksheet-arabic-grammar.jpg" alt="ورقة عمل قواعد النحو">
+                        <div class="worksheet-level">المستوى: متوسط</div>
+                    </div>
+                    <div class="worksheet-card-content">
+                        <h3>قواعد النحو العربي</h3>
+                        <p>ورقة عمل تحتوي على تمارين متنوعة لتطبيق قواعد النحو العربي</p>
+                        <div class="worksheet-meta">
+                            <span>عدد الصفحات: 5</span>
+                            <span>تاريخ الإضافة: 15/06/2023</span>
+                        </div>
+                        <a href="#" class="btn-primary">تحميل PDF</a>
+                    </div>
+                </div>
+                
+                <div class="worksheet-card" data-category="arabic">
+                    <div class="worksheet-card-image">
+                        <img src="images/worksheet-arabic-spelling.jpg" alt="ورقة عمل الإملاء">
+                        <div class="worksheet-level">المستوى: مبتدئ</div>
+                    </div>
+                    <div class="worksheet-card-content">
+                        <h3>تمارين الإملاء</h3>
+                        <p>ورقة عمل تحتوي على تمارين متنوعة لتحسين مهارات الإملاء والكتابة</p>
+                        <div class="worksheet-meta">
+                            <span>عدد الصفحات: 3</span>
+                            <span>تاريخ الإضافة: 20/06/2023</span>
+                        </div>
+                        <a href="#" class="btn-primary">تحميل PDF</a>
+                    </div>
+                </div>
+                
+                <!-- Math Worksheets -->
+                <div class="worksheet-card" data-category="math">
+                    <div class="worksheet-card-image">
+                        <img src="images/worksheet-algebra.jpg" alt="ورقة عمل الجبر">
+                        <div class="worksheet-level">المستوى: متقدم</div>
+                    </div>
+                    <div class="worksheet-card-content">
+                        <h3>تمارين الجبر</h3>
+                        <p>ورقة عمل تحتوي على مسائل متنوعة في الجبر والمعادلات</p>
+                        <div class="worksheet-meta">
+                            <span>عدد الصفحات: 6</span>
+                            <span>تاريخ الإضافة: 05/07/2023</span>
+                        </div>
+                        <a href="#" class="btn-primary">تحميل PDF</a>
+                    </div>
+                </div>
+                
+                <div class="worksheet-card" data-category="math">
+                    <div class="worksheet-card-image">
+                        <img src="images/worksheet-geometry.jpg" alt="ورقة عمل الهندسة">
+                        <div class="worksheet-level">المستوى: متوسط</div>
+                    </div>
+                    <div class="worksheet-card-content">
+                        <h3>تمارين الهندسة</h3>
+                        <p>ورقة عمل تحتوي على مسائل متنوعة في الهندسة والأشكال الهندسية</p>
+                        <div class="worksheet-meta">
+                            <span>عدد الصفحات: 4</span>
+                            <span>تاريخ الإضافة: 12/07/2023</span>
+                        </div>
+                        <a href="#" class="btn-primary">تحميل PDF</a>
+                    </div>
+                </div>
+                
+                <!-- Science Worksheets -->
+                <div class="worksheet-card" data-category="science">
+                    <div class="worksheet-card-image">
+                        <img src="images/worksheet-physics.jpg" alt="ورقة عمل الفيزياء">
+                        <div class="worksheet-level">المستوى: متقدم</div>
+                    </div>
+                    <div class="worksheet-card-content">
+                        <h3>تمارين الفيزياء</h3>
+                        <p>ورقة عمل تحتوي على مسائل متنوعة في الفيزياء والميكانيكا</p>
+                        <div class="worksheet-meta">
+                            <span>عدد الصفحات: 5</span>
+                            <span>تاريخ الإضافة: 18/07/2023</span>
+                        </div>
+                        <a href="#" class="btn-primary">تحميل PDF</a>
+                    </div>
+                </div>
+                
+                <div class="worksheet-card" data-category="science">
+                    <div class="worksheet-card-image">
+                        <img src="images/worksheet-chemistry.jpg" alt="ورقة عمل الكيمياء">
+                        <div class="worksheet-level">المستوى: متوسط</div>
+                    </div>
+                    <div class="worksheet-card-content">
+                        <h3>تمارين الكيمياء</h3>
+                        <p>ورقة عمل تحتوي على مسائل متنوعة في الكيمياء والتفاعلات الكيميائية</p>
+                        <div class="worksheet-meta">
+                            <span>عدد الصفحات: 4</span>
+                            <span>تاريخ الإضافة: 25/07/2023</span>
+                        </div>
+                        <a href="#" class="btn-primary">تحميل PDF</a>
+                    </div>
+                </div>
+                
+                <!-- History Worksheets -->
+                <div class="worksheet-card" data-category="history">
+                    <div class="worksheet-card-image">
+                        <img src="images/worksheet-islamic-history.jpg" alt="ورقة عمل التاريخ الإسلامي">
+                        <div class="worksheet-level">المستوى: متوسط</div>
+                    </div>
+                    <div class="worksheet-card-content">
+                        <h3>تمارين التاريخ الإسلامي</h3>
+                        <p>ورقة عمل تحتوي على أسئلة متنوعة حول التاريخ الإسلامي</p>
+                        <div class="worksheet-meta">
+                            <span>عدد الصفحات: 3</span>
+                            <span>تاريخ الإضافة: 02/08/2023</span>
+                        </div>
+                        <a href="#" class="btn-primary">تحميل PDF</a>
+                    </div>
+                </div>
+                
+                <div class="worksheet-card" data-category="history">
+                    <div class="worksheet-card-image">
+                        <img src="images/worksheet-geography.jpg" alt="ورقة عمل الجغرافيا">
+                        <div class="worksheet-level">المستوى: مبتدئ</div>
+                    </div>
+                    <div class="worksheet-card-content">
+                        <h3>تمارين الجغرافيا</h3>
+                        <p>ورقة عمل تحتوي على أسئلة متنوعة حول الجغرافيا الطبيعية والبشرية</p>
+                        <div class="worksheet-meta">
+                            <span>عدد الصفحات: 3</span>
+                            <span>تاريخ الإضافة: 10/08/2023</span>
+                        </div>
+                        <a href="#" class="btn-primary">تحميل PDF</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <section class="printing-tips">
+        <div class="container">
+            <h2 class="section-title">نصائح للطباعة</h2>
+            <div class="tips-container">
+                <div class="tip">
+                    <div class="tip-icon">
+                        <img src="images/icon-paper.svg" alt="نوع الورق">
+                    </div>
+                    <div class="tip-content">
+                        <h3>استخدم ورقاً مناسباً</h3>
+                        <p>استخدم ورقاً بوزن 80-100 جرام للحصول على أفضل نتائج للطباعة</p>
+                    </div>
+                </div>
+                <div class="tip">
+                    <div class="tip-icon">
+                        <img src="images/icon-printer.svg" alt="إعدادات الطابعة">
+                    </div>
+                    <div class="tip-content">
+                        <h3>اضبط إعدادات الطابعة</h3>
+                        <p>تأكد من ضبط إعدادات الطابعة على جودة عالية للحصول على طباعة واضحة</p>
+                    </div>
+                </div>
+                <div class="tip">
+                    <div class="tip-icon">
+                        <img src="images/icon-preview.svg" alt="معاينة قبل الطباعة">
+                    </div>
+                    <div class="tip-content">
+                        <h3>عاين قبل الطباعة</h3>
+                        <p>قم بمعاينة الملف قبل الطباعة للتأكد من أن كل شيء يظهر بشكل صحيح</p>
+                    </div>
+                </div>
+                <div class="tip">
+                    <div class="tip-icon">
+                        <img src="images/icon-save.svg" alt="حفظ الملفات">
+                    </div>
+                    <div class="tip-content">
+                        <h3>احفظ الملفات</h3>
+                        <p>احفظ الملفات على جهازك لاستخدامها لاحقاً دون الحاجة لتحميلها مرة أخرى</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="newsletter">
+        <div class="container">
+            <h2>اشترك في نشرتنا البريدية</h2>
+            <p>احصل على آخر أوراق العمل والتحديثات مباشرة إلى بريدك الإلكتروني</p>
+            <form class="newsletter-form">
+                <input type="email" placeholder="أدخل بريدك الإلكتروني" required>
+                <button type="submit" class="btn">اشترك الآن</button>
+            </form>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <h2>تعلّم</h2>
+                    <p>موقع تعليمي عربي شامل</p>
+                </div>
+                <div class="footer-links">
+                    <h3>روابط سريعة</h3>
+                    <ul>
+                        <li><a href="index.html">الرئيسية</a></li>
+                        <li><a href="subjects.html">المواد الدراسية</a></li>
+                        <li><a href="resources.html">مصادر تعليمية</a></li>
+                        <li><a href="about.html">من نحن</a></li>
+                        <li><a href="contact.html">اتصل بنا</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h3>تواصل معنا</h3>
+                    <p>البريد الإلكتروني: info@learn-arabic.com</p>
+                    <p>الهاتف: +123456789</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2023 موقع تعلّم. جميع الحقوق محفوظة.</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

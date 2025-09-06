@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>فيديوهات تعليمية - موقع تعليمي عربي</title>
+    <link rel="stylesheet" href="css/style.css">
+    <!-- Google Fonts for Arabic typography -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="logo">
+                <h1>تعلّم</h1>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="index.html">الرئيسية</a></li>
+                    <li><a href="subjects.html">المواد الدراسية</a></li>
+                    <li><a href="resources.html">مصادر تعليمية</a></li>
+                    <li><a href="about.html">من نحن</a></li>
+                    <li><a href="contact.html">اتصل بنا</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="videos-section">
+        <div class="container">
+            <h2 class="section-title">فيديوهات تعليمية</h2>
+            <p class="section-description">مجموعة من الفيديوهات التعليمية التي تشرح المفاهيم الأساسية بطريقة مبسطة</p>
+            
+            <div class="filter-section">
+                <h3>تصفية حسب المادة:</h3>
+                <div class="filter-buttons">
+                    <button class="filter-btn active" data-filter="all">الكل</button>
+                    <button class="filter-btn" data-filter="arabic">اللغة العربية</button>
+                    <button class="filter-btn" data-filter="math">الرياضيات</button>
+                    <button class="filter-btn" data-filter="science">العلوم</button>
+                    <button class="filter-btn" data-filter="history">التاريخ</button>
+                </div>
+            </div>
+            
+            <div class="videos-grid">
+                <!-- Arabic Language Videos -->
+                <div class="video-card" data-category="arabic">
+                    <div class="video-thumbnail">
+                        <img src="images/video-arabic-grammar.jpg" alt="قواعد النحو العربي">
+                        <div class="video-duration">15:30</div>
+                        <div class="play-button">
+                            <i class="play-icon"></i>
+                        </div>
+                    </div>
+                    <div class="video-content">
+                        <h3>قواعد النحو العربي - الجزء الأول</h3>
+                        <p>شرح مبسط لقواعد النحو العربي الأساسية للمبتدئين</p>
+                        <div class="video-meta">
+                            <span>المشاهدات: 15,000</span>
+                            <span>تاريخ النشر: 10/05/2023</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="video-card" data-category="arabic">
+                    <div class="video-thumbnail">
+                        <img src="images/video-arabic-literature.jpg" alt="الأدب العربي">
+                        <div class="video-duration">20:45</div>
+                        <div class="play-button">
+                            <i class="play-icon"></i>
+                        </div>
+                    </div>
+                    <div class="video-content">
+                        <h3>روائع الشعر العربي</h3>
+                        <p>استعراض لأهم قصائد الشعر العربي عبر العصور مع شرح معانيها</p>
+                        <div class="video-meta">
+                            <span>المشاهدات: 12,500</span>
+                            <span>تاريخ النشر: 22/06/2023</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Math Videos -->
+                <div class="video-card" data-category="math">
+                    <div class="video-thumbnail">
+                        <img src="images/video-algebra.jpg" alt="الجبر">
+                        <div class="video-duration">18:20</div>
+                        <div class="play-button">
+                            <i class="play-icon"></i>
+                        </div>
+                    </div>
+                    <div class="video-content">
+                        <h3>حل المعادلات الجبرية</h3>
+                        <p>شرح طرق حل المعادلات الجبرية من الدرجة الأولى والثانية</p>
+                        <div class="video-meta">
+                            <span>المشاهدات: 18,200</span>
+                            <span>تاريخ النشر: 05/07/2023</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="video-card" data-category="math">
+                    <div class="video-thumbnail">
+                        <img src="images/video-geometry.jpg" alt="الهندسة">
+                        <div class="video-duration">22:15</div>
+                        <div class="play-button">
+                            <i class="play-icon"></i>
+                        </div>
+                    </div>
+                    <div class="video-content">
+                        <h3>الهندسة الفراغية</h3>
+                        <p>شرح مفاهيم الهندسة الفراغية والأشكال ثلاثية الأبعاد</p>
+                        <div class="video-meta">
+                            <span>المشاهدات: 14,800</span>
+                            <span>تاريخ النشر: 18/07/2023</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Science Videos -->
+                <div class="video-card" data-category="science">
+                    <div class="video-thumbnail">
+                        <img src="images/video-physics.jpg" alt="الفيزياء">
+                        <div class="video-duration">25:10</div>
+                        <div class="play-button">
+                            <i class="play-icon"></i>
+                        </div>
+                    </div>
+                    <div class="video-content">
+                        <h3>قوانين نيوتن للحركة</h3>
+                        <p>شرح قوانين نيوتن الثلاثة للحركة مع أمثلة تطبيقية</p>
+                        <div class="video-meta">
+                            <span>المشاهدات: 20,500</span>
+                            <span>تاريخ النشر: 02/08/2023</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="video-card" data-category="science">
+                    <div class="video-thumbnail">
+                        <img src="images/video-chemistry.jpg" alt="الكيمياء">
+                        <div class="video-duration">19:40</div>
+                        <div class="play-button">
+                            <i class="play-icon"></i>
+                        </div>
+                    </div>
+                    <div class="video-content">
+                        <h3>التفاعلات الكيميائية</h3>
+                        <p>شرح أنواع التفاعلات الكيميائية مع تجارب عملية</p>
+                        <div class="video-meta">
+                            <span>المشاهدات: 16,700</span>
+                            <span>تاريخ النشر: 15/08/2023</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- History Videos -->
+                <div class="video-card" data-category="history">
+                    <div class="video-thumbnail">
+                        <img src="images/video-islamic-history.jpg" alt="التاريخ الإسلامي">
+                        <div class="video-duration">30:25</div>
+                        <div class="play-button">
+                            <i class="play-icon"></i>
+                        </div>
+                    </div>
+                    <div class="video-content">
+                        <h3>العصر الذهبي للحضارة الإسلامية</h3>
+                        <p>استعراض لأهم إنجازات الحضارة الإسلامية في العصر الذهبي</p>
+                        <div class="video-meta">
+                            <span>المشاهدات: 22,300</span>
+                            <span>تاريخ النشر: 20/06/2023</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="video-card" data-category="history">
+                    <div class="video-thumbnail">
+                        <img src="images/video-geography.jpg" alt="الجغرافيا">
+                        <div class="video-duration">23:50</div>
+                        <div class="play-button">
+                            <i class="play-icon"></i>
+                        </div>
+                    </div>
+                    <div class="video-content">
+                        <h3>الجغرافيا الطبيعية للوطن العربي</h3>
+                        <p>شرح الخصائص الجغرافية الطبيعية للوطن العربي</p>
+                        <div class="video-meta">
+                            <span>المشاهدات: 17,900</span>
+                            <span>تاريخ النشر: 05/09/2023</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="pagination">
+                <a href="#" class="pagination-prev disabled">السابق</a>
+                <a href="#" class="pagination-number active">1</a>
+                <a href="#" class="pagination-number">2</a>
+                <a href="#" class="pagination-number">3</a>
+                <a href="#" class="pagination-next">التالي</a>
+            </div>
+        </div>
+    </section>
+    
+    <section class="video-playlists">
+        <div class="container">
+            <h2 class="section-title">قوائم تشغيل مقترحة</h2>
+            <div class="playlists-container">
+                <div class="playlist">
+                    <h3>أساسيات اللغة العربية</h3>
+                    <p>سلسلة فيديوهات تعليمية تغطي أساسيات اللغة العربية للمبتدئين</p>
+                    <div class="playlist-meta">
+                        <span>عدد الفيديوهات: 12</span>
+                        <span>المدة الإجمالية: 3 ساعات</span>
+                    </div>
+                    <a href="#" class="btn-secondary">مشاهدة السلسلة</a>
+                </div>
+                
+                <div class="playlist">
+                    <h3>الرياضيات للمرحلة الثانوية</h3>
+                    <p>سلسلة فيديوهات تغطي منهج الرياضيات للمرحلة الثانوية</p>
+                    <div class="playlist-meta">
+                        <span>عدد الفيديوهات: 20</span>
+                        <span>المدة الإجمالية: 5 ساعات</span>
+                    </div>
+                    <a href="#" class="btn-secondary">مشاهدة السلسلة</a>
+                </div>
+                
+                <div class="playlist">
+                    <h3>العلوم التطبيقية</h3>
+                    <p>سلسلة فيديوهات تشرح مفاهيم العلوم التطبيقية مع تجارب عملية</p>
+                    <div class="playlist-meta">
+                        <span>عدد الفيديوهات: 15</span>
+                        <span>المدة الإجمالية: 4 ساعات</span>
+                    </div>
+                    <a href="#" class="btn-secondary">مشاهدة السلسلة</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="newsletter">
+        <div class="container">
+            <h2>اشترك في نشرتنا البريدية</h2>
+            <p>احصل على آخر الفيديوهات التعليمية مباشرة إلى بريدك الإلكتروني</p>
+            <form class="newsletter-form">
+                <input type="email" placeholder="أدخل بريدك الإلكتروني" required>
+                <button type="submit" class="btn">اشترك الآن</button>
+            </form>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <h2>تعلّم</h2>
+                    <p>موقع تعليمي عربي شامل</p>
+                </div>
+                <div class="footer-links">
+                    <h3>روابط سريعة</h3>
+                    <ul>
+                        <li><a href="index.html">الرئيسية</a></li>
+                        <li><a href="subjects.html">المواد الدراسية</a></li>
+                        <li><a href="resources.html">مصادر تعليمية</a></li>
+                        <li><a href="about.html">من نحن</a></li>
+                        <li><a href="contact.html">اتصل بنا</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h3>تواصل معنا</h3>
+                    <p>البريد الإلكتروني: info@learn-arabic.com</p>
+                    <p>الهاتف: +123456789</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2023 موقع تعلّم. جميع الحقوق محفوظة.</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
